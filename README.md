@@ -217,19 +217,17 @@ Backend URL:
 - Simplify service requests and bookings.
 - Provide a transparent service marketplace.
 
-📚 Documentation Index
+📚 Project Documentation
 
 1. Software Requirement Specification (SRS)
 2. System Architecture
-3. Database Design
-4. Data Flow Diagrams
-5. User Stories
-6. Phase 1 – Planning and Design
-7. Phase 2 – Requirement Analysis
-8. Phase 3 – System Design
-9. Phase 4 – Development
-10. Phase 5 – Testing
-11. Phase 6 – Final Documentation and Demonstration
+3. Database Schema Documentation
+4. REST API Documentation
+5. User Roles & Workflows
+6. Phase 1 – Planning & Design
+7. Phase 2 – Development
+8. Phase 3 – Testing & Validation Report
+9. Final Project Demonstration Guide
 
 🌟 Future Enhancements
 
