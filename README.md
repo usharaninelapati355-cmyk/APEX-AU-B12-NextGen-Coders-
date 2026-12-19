@@ -252,10 +252,14 @@ Domain: Online Service Marketplace
 
 Repository: GitHub
 
+🚀 Demo video
+
+https://drive.google.com/file/d/1iqy0Be0xypp92AUZVR_iSutxIWta37Co/view?usp=drive_link
+
 📄 License
 
 This project is developed for educational purposes as part of a Full Stack Development project.
 
 ---
 
-SkillLink – Connecting Skills, Creating Opportunities! 🚀 ok naa
+SkillLink – Connecting Skills, Creating Opportunities! 🚀 
